@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fertilizer Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <span class="nav-title">🌦 Fertilizer Recommendation</span>
+    <a href="{{ url_for('index') }}" class="logout-btn">⬅ Back</a>
+</div>
+
+<div class="card">
+    <h2>Crop: {{ crop | capitalize }}</h2>
+
+    <p><strong>Weather:</strong> {{ weather }}</p>
+    <p><strong>Temperature:</strong> {{ temp }} °C</p>
+    <p><strong>Humidity:</strong> {{ humidity }} %</p>
+
+    <hr>
+
+    <h3>🧪 Fertilizer Recommendation</h3>
+    <p><strong>Name:</strong> {{ fertilizer }}</p>
+    <p><strong>Quantity:</strong> {{ quantity }} kg/acre</p>
+</div>
+
+</body>
+</html>
