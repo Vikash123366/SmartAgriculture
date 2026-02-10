@@ -304,4 +304,70 @@ button:hover {
         vertical-align: middle;
     }
 }
+/* =========================
+   LOGIN PAGE – MOBILE FIX
+   ========================= */
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Login card base */
+.login-body .card {
+    width: 100%;
+    max-width: 360px;
+    padding: 22px 20px;
+    margin: 0 auto;
+    border-radius: 14px;
+}
+
+/* Heading alignment */
+.login-body .card h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs spacing */
+.login-body .form-group {
+    width: 100%;
+}
+
+.login-body .form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+/* Login button full width */
+.login-body button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+/* Error box */
+.login-body .result {
+    font-size: 14px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+    .login-body .card {
+        padding: 18px 16px;
+    }
+
+    .login-body .card h1 {
+        font-size: 20px;
+    }
+}
+
 
